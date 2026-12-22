@@ -19,7 +19,7 @@ Local also means it works offline, on a plane, behind a corporate firewall, or o
 
 EzReader aims to do the everyday PDF tasks well, not every task imaginable.
 
-- **One small download.** About 3 MB for the installer. The app reuses what the system already has (its webview, its OCR engine, its fonts, its PDF previewer on Windows) instead of bundling large runtimes.
+- **One small download.** About 6 MB for the Windows installer. The app reuses what the system already has (its webview, its OCR engine, its fonts, its PDF previewer on Windows) instead of bundling large runtimes.
 - **Fast to open.** It starts in a moment and opens large PDFs quickly. Performance is checked in CI with a 1,500-page load test.
 - **A home screen that says what it does.** Five clear entry points: Annotate & sign, Arrange pages, Protect & redact, Convert & compress, Quick look.
 - **Three modes, not thirty toolbars.** Once a file is open: Read, Annotate, Edit. The side panel and the menus are the same in all three.
